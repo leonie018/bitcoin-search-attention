@@ -1,0 +1,8 @@
+# 统一换行符，避免 Windows / Linux 协作者之间产生无意义 diff
+* text=auto eol=lf
+
+# 二进制/数据文件不做文本转换
+*.png binary
+*.jpg binary
+*.pdf binary
+*.xlsx binary
